@@ -23,7 +23,7 @@ export function SiteHeader() {
   const signIn = ACCOUNT_URL;
   return (
     <>
-      <aside className="announce" aria-label="Affiliate program">
+      <aside className="announce deal-hide" aria-label="Affiliate program">
         <div className="in">
           <span className="pill">Affiliates</span> Earn {AFFILIATE_PERCENT}% of every first payment you send our way.{" "}
           <Link href="/affiliates">Join the program →</Link>

@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
 import { Caveat, Hanken_Grotesk } from "next/font/google";
 import { ANIM_BOOT, DrawAnimator } from "@/components/DrawAnimator";
+import { DealBar } from "@/components/DealBar";
 import { SiteFooter } from "@/components/SiteFooter";
 import { JsonLd } from "@/components/JsonLd";
 import { SiteHeader } from "@/components/SiteHeader";
+import { dealBoot } from "@/lib/deal";
 import { BASE_URL } from "@/lib/seo";
 import { CONTACT_EMAIL, LOWEST_PRICE } from "@/lib/site";
 import "./globals.css";
@@ -51,9 +53,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html lang="en" className={`${hanken.variable} ${caveat.variable} h-full antialiased`} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: ANIM_BOOT }} />
+        <script dangerouslySetInnerHTML={{ __html: dealBoot() }} />
       </head>
       <body className="flex min-h-full flex-col font-sans">
         <JsonLd data={ORG_LD} />
+        <DealBar />
         <SiteHeader />
         <main className="flex-1">{children}</main>
         <SiteFooter />

@@ -9,6 +9,13 @@ export type CareService = (typeof PRICES.care.services)[number];
 
 export const CARE_PACKAGES: CarePackage[] = PRICES.care.packages;
 
+/** The Care package (the first one), whose first month the Black Friday deal gives free (lib/deal.ts). */
+export const CARE_DEAL: CarePackage = (() => {
+  const p = CARE_PACKAGES.find((c) => c.key === "care");
+  if (!p) throw new Error("No Care package in pricing.json");
+  return p;
+})();
+
 /** The lowest monthly care price, in dollars. */
 export const CARE_FROM = Math.min(...CARE_PACKAGES.map((p) => p.monthly));
 

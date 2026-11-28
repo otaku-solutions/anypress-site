@@ -109,6 +109,16 @@
     font-weight: 700;
     text-decoration: underline;
   }
+  /* The Black Friday deal (lib/deal.ts): <html data-deal="on"> is set in the browser only inside the window. */
+  .deal-only {
+    display: none;
+  }
+  html[data-deal="on"] .deal-only {
+    display: block;
+  }
+  html[data-deal="on"] .deal-hide {
+    display: none;
+  }
 
   /* ---------- page hero (inner pages) ---------- */
   .page-hero {
