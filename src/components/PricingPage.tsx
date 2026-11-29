@@ -197,8 +197,8 @@ export function PricingPage() {
           <p id="deal" className="deal-only mt-3 scroll-mt-24 rounded-xl bg-paper-2 px-4 py-3 text-sm text-pretty">
             <strong>Black Friday:</strong> start any website plan on yearly billing between Nov 27 and Nov 30, 11:59pm PT, and your first
             month of {CARE_DEAL.name} is free: {careTime(CARE_DEAL.minutes)} of changes, answered within {CARE_DEAL.answer}, and a monthly
-            report. Use it by Jan 31, 2027. After you buy, add {CARE_DEAL.name} from your website&apos;s card in your account, and we
-            refund your first {CARE_DEAL.name} payment. Your {TRIAL_DAYS} free days and 30 day refund on the first payment stay the same.
+            report. After you buy, we email you a one-use code and a link that adds {CARE_DEAL.name} with the first month at $0. Use it by
+            Jan 31, 2027. Your {TRIAL_DAYS} free days and 30 day refund on the first payment stay the same.
             Pick yearly on your plan&apos;s page.
           </p>
         </div>
