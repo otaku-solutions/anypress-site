@@ -25,6 +25,14 @@ export interface Change {
 
 export const CHANGES: Change[] = [
   {
+    id: "fluentcomments",
+    date: "2026-12-13",
+    kind: "new",
+    title: "A faster comment box on your blog posts, with no spam and no CAPTCHA",
+    body: "Your posts now come with FluentComments. Readers comment without the page reloading, spam is stopped without a CAPTCHA, and people get an email when someone replies to them. It takes your site's colours, type and logo. New posts are open for comments; pages stay closed.",
+    for: ["website", "bookings", "store", "community", "everything"],
+  },
+  {
     id: "compare-mainwp",
     date: "2026-11-27",
     kind: "new",
