@@ -25,6 +25,24 @@ export interface Change {
 
 export const CHANGES: Change[] = [
   {
+    id: "fluentcomments",
+    date: "2026-12-13",
+    kind: "new",
+    title: "A faster comment box on your blog posts, with no spam and no CAPTCHA",
+    body: "Your posts now come with FluentComments. Readers comment without the page reloading, spam is stopped without a CAPTCHA, and people get an email when someone replies to them. It takes your site's colours, type and logo. New posts are open for comments; pages stay closed.",
+    for: ["website", "bookings", "store", "community", "everything"],
+  },
+  {
+    id: "compare-mainwp",
+    date: "2026-11-27",
+    kind: "new",
+    minor: true,
+    title: "Side-by-sides with MainWP, and more detail on every comparison",
+    body: "See how AnyPress compares with MainWP if you sell websites, with what each one leaves for you to do after a site is sold and before it's built. Every comparison page now goes into more detail and answers the questions people ask.",
+    for: [],
+    link: { href: "/compare/mainwp", label: "AnyPress vs MainWP" },
+  },
+  {
     id: "starter-pages-with-survey-forms",
     date: "2026-11-24",
     kind: "new",
