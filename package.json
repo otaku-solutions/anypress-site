@@ -16,9 +16,9 @@
     "prices:check": "node scripts/prices.mjs --check"
   },
   "dependencies": {
-    "@php-wasm/progress": "^3.1.64",
+    "@php-wasm/progress": "^3.1.72",
     "lottie-web": "5.13.0",
-    "next": "16.4.6",
+    "next": "16.5.3",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
@@ -27,9 +27,9 @@
     "@types/node": "^26",
     "@types/react": "^19",
     "@types/react-dom": "^19",
-    "@wp-playground/client": "^3.1.64",
+    "@wp-playground/client": "^3.1.72",
     "eslint": "^10",
-    "eslint-config-next": "16.4.6",
+    "eslint-config-next": "16.5.3",
     "fallow": "3.42.0",
     "roughjs": "^4.6.6",
     "tailwindcss": "^4",
